@@ -67,10 +67,8 @@ source .venv/bin/activate
 ### 3.2. Installer les packages Python
 
 ```bash
-pip install openai flask
+pip install -r requirements.txt
 ```
-
-(Ou `pip install -r requirements.txt` si tu as créé ce fichier.)
 
 ---
 
