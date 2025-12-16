@@ -53,8 +53,6 @@ Clone ou copie le projet, puis installe les dépendances.
 Dans ton terminal, à la racine du projet :
 
 ```bash
-cd mpako-doc-bot
-
 # Crée un environnement virtuel (macOS / Linux)
 python3 -m venv .venv
 source .venv/bin/activate
@@ -120,7 +118,6 @@ Ce script va :
 Exécution :
 
 ```bash
-cd mpako-doc-bot
 python prepare_vector_store.py
 ```
 
@@ -154,7 +151,6 @@ Assure-toi que :
 Puis :
 
 ```bash
-cd mpako-doc-bot
 python app.py
 ```
 
